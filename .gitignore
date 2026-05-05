@@ -1,0 +1,22 @@
+# Dataset - khong push len git
+data/train/
+data/test/
+data/*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
